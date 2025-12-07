@@ -1,0 +1,457 @@
+@font-face {
+  font-family: Poppins;
+  src: url(../assets/fonts/PoppinsThin.ttf);
+  font-weight: 100;
+}
+
+@font-face {
+  font-family: Poppins;
+  src: url(../assets/fonts/PoppinsExtraLight.ttf);
+  font-weight: 200;
+}
+
+@font-face {
+  font-family: Poppins;
+  src: url(../assets/fonts/PoppinsLight.ttf);
+  font-weight: 300;
+}
+
+@font-face {
+  font-family: Poppins;
+  src: url(../assets/fonts/PoppinsRegular.ttf);
+  font-weight: 400;
+}
+
+@font-face {
+  font-family: Poppins;
+  src: url(../assets/fonts/PoppinsMedium.ttf);
+  font-weight: 500;
+}
+
+@font-face {
+  font-family: Poppins;
+  src: url(../assets/fonts/PoppinsSemiBold.ttf);
+  font-weight: 600;
+}
+
+@font-face {
+  font-family: Poppins;
+  src: url(../assets/fonts/PoppinsBold.ttf);
+  font-weight: 700;
+}
+
+@font-face {
+  font-family: Poppins;
+  src: url(../assets/fonts/PoppinsExtraBold.ttf);
+  font-weight: 800;
+}
+
+@font-face {
+  font-family: Poppins;
+  src: url(../assets/fonts/PoppinsBlack.ttf);
+  font-weight: 900;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+
+  text-decoration: none;
+}
+
+body {
+  background: #1f2122;
+  font-family: Poppins;
+}
+
+.navbar {
+  max-width: 1300px;
+  margin: 0 auto;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 0;
+  min-height: 80px;
+  margin-bottom: 20px;
+}
+
+.nav__left {
+  display: flex;
+  align-items: center;
+}
+
+.nav__right {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.nav__left__container {
+  display: flex;
+  align-items: center;
+  gap: 150px;
+}
+
+.nav__left__input {
+  display: flex;
+  align-items: center;
+  font-family: Poppins;
+}
+
+.nav__left__img {
+  margin-top: 10px;
+}
+
+.nav__right__profile__img {
+  display: flex;
+  align-items: center;
+  background-color: #27292a;
+  padding-right: 10px;
+  padding-left: 20px;
+  border-radius: 23px;
+}
+
+.nav__right__profile__img:hover {
+  background-color: #e75e8d;
+  transition: 0.3s ease all;
+  .nav__link {
+    color: #fff;
+  }
+}
+
+.nav__link {
+  font-size: 14px;
+  color: #666;
+  padding: 13px 10px;
+  display: block;
+}
+
+.nav__link:hover {
+  color: #f99;
+}
+
+.nav__right__img {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  margin-left: 5px;
+}
+
+.nav__left__input {
+  background-color: #27292a;
+  border-radius: 23px;
+  border: none;
+  color: #666;
+  font-size: 14px;
+  margin-top: 10px;
+}
+
+.nav__left__icon {
+  font-size: 16px;
+  color: #666;
+  margin-top: 10px;
+  font-weight: 700;
+}
+
+.nav__left__icon__input {
+  background-color: #27292a;
+  height: 46px;
+  border-radius: 23px;
+  font-size: 14px;
+  padding: 0px 5px 10px 45px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+main {
+  margin-top: 110px;
+  background-color: #27292a;
+  padding: 60px;
+  border-radius: 23px;
+  max-width: 1300px;
+  margin: 0 auto;
+}
+
+.hero {
+  background-image: url(../assets/images/banner-bg.jpg);
+  background-position: center center;
+  background-size: cover;
+  min-height: 380px;
+  border-radius: 23px;
+  padding: 80px 60px;
+  max-width: 1300px;
+  margin: 0 auto;
+}
+
+.hero__infos {
+  width: 60%;
+}
+
+.hero__title1 {
+  font-size: 20px;
+  color: #fff;
+  font-weight: 400;
+  margin-bottom: 25px;
+  line-height: 1.2;
+}
+
+.hero__title {
+  font-size: 45px;
+  text-transform: uppercase;
+  margin-bottom: 25px;
+  color: #fff;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.hero__title__span {
+  color: #ec6090;
+}
+
+.hero__button {
+  font-size: 14px;
+  color: #fff;
+  background-color: #e75e8d;
+  padding: 12px 30px;
+  display: inline-block;
+  border-radius: 25px;
+  font-weight: 400;
+  text-transform: capitalize;
+  letter-spacing: 0.5px;
+  transition: all 0.3s;
+  border: none;
+}
+
+.hero__button:hover {
+  background-color: #fff;
+  color: #e75e8d;
+}
+
+.popular {
+  margin-top: 60px;
+  padding: 30px;
+  background-color: #1f2122;
+  border-radius: 23px;
+}
+
+.popular__title {
+  font-size: 34px;
+  margin-bottom: 30px;
+  color: #ec6090;
+  line-height: 1.2;
+  font-weight: 700;
+}
+
+.popular__title__span {
+  color: #fff;
+  text-decoration: underline;
+}
+
+.popular__card {
+  background-color: #27292a;
+  padding: 30px 15px;
+  border-radius: 23px;
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+.popular__card__left__right {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.popular__card__right {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.popular__card__title {
+  font-size: 15px;
+  font-weight: 700;
+  color: #fff;
+}
+
+.popular__card__subtitle {
+  font-weight: 400;
+  color: #666;
+  margin-top: 7px;
+  font-size: 15px;
+}
+
+.popular__card__number {
+  color: #fff;
+  font-size: 14px;
+}
+
+.popular__card__star__icon {
+  color: yellow;
+}
+
+.popular__card__download__icon {
+  color: #ec6090;
+}
+
+.popular__cards {
+  display: grid;
+  grid-template-columns: repeat(4, auto);
+  gap: 24px;
+}
+
+.popular__card__img {
+  width: 100%;
+  border-radius: 23px;
+  margin-bottom: 20px;
+}
+
+.popular__button {
+  font-size: 14px;
+  color: #fff;
+  background-color: #e75e8d;
+  padding: 12px 30px;
+  border-radius: 25px;
+  font-weight: 400;
+  letter-spacing: 0.5px;
+  transition: all 0.3s;
+  border: none;
+  font-family: Poppins;
+}
+
+.popular__button:hover {
+  background-color: #fff;
+  color: #e75e8d;
+}
+
+.popular__button__container {
+  margin-bottom: -53px;
+  text-align: center;
+}
+
+.library {
+  margin-top: 60px;
+  padding: 30px;
+  background-color: #1f2122;
+  border-radius: 23px;
+}
+
+.library__title {
+  font-size: 34px;
+  margin-bottom: 30px;
+  color: #ec6090;
+  line-height: 1.2;
+  font-weight: 700;
+}
+
+.library__title__span {
+  color: #fff;
+  text-decoration: underline;
+}
+
+.library__games {
+  border-bottom: 1px solid #27292a;
+  margin-bottom: 20px;
+  padding-bottom: 20px;
+}
+
+.library__game__container {
+  width: 17%;
+  margin-top: 15px;
+}
+
+.library__games__infos {
+  display: flex;
+  align-items: center;
+}
+
+.library__game__title {
+  font-size: 15px;
+  margin-bottom: 5px;
+  color: #fff;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.library__game__subtitle {
+  color: #666;
+  font-size: 14px;
+  font-weight: 400;
+}
+
+.library__game__img {
+  max-width: 80px;
+  border-radius: 23px;
+  width: 100%;
+  margin-right: 40px;
+}
+
+.library__game__button {
+  font-size: 14px;
+  border: 1px solid #ec6090;
+  padding: 12px 30px;
+  display: inline-block;
+  border-radius: 25px;
+  font-weight: 400;
+  letter-spacing: 0.5px;
+  transition: all 0.3s;
+  border-color: #666;
+  color: #666;
+}
+
+.library__button {
+  font-size: 14px;
+  color: #fff;
+  background-color: #e75e8d;
+  padding: 12px 30px;
+  border-radius: 25px;
+  font-weight: 400;
+  letter-spacing: 0.5px;
+  transition: all 0.3s;
+  border: none;
+  font-family: Poppins;
+}
+
+.library__button:hover {
+  background-color: #fff;
+  color: #e75e8d;
+}
+
+.library__button__container {
+  margin-bottom: -53px;
+  text-align: center;
+}
+
+.library__game__button2 {
+  font-size: 14px;
+  color: #ec6090;
+  border: 1px solid #ec6090;
+  padding: 12px 30px;
+  display: inline-block;
+  border-radius: 25px;
+  font-weight: 400;
+  letter-spacing: 0.5px;
+  transition: all 0.3s;
+}
+
+.library__game__button2:hover {
+  border-color: #fff;
+  background-color: #fff;
+  color: #e75e8d;
+}
+
+.footer {
+  padding: 30px 0;
+}
+
+.footer__text {
+  text-align: center;
+  color: #fff;
+  font-weight: 300;
+  font-size: 15px;
+  line-height: 30px;
+}
+
+

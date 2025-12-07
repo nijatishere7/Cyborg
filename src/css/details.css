@@ -1,0 +1,426 @@
+@font-face {
+  font-family: Poppins;
+  src: url(../assets/fonts/PoppinsThin.ttf);
+  font-weight: 100;
+}
+
+@font-face {
+  font-family: Poppins;
+  src: url(../assets/fonts/PoppinsExtraLight.ttf);
+  font-weight: 200;
+}
+
+@font-face {
+  font-family: Poppins;
+  src: url(../assets/fonts/PoppinsLight.ttf);
+  font-weight: 300;
+}
+
+@font-face {
+  font-family: Poppins;
+  src: url(../assets/fonts/PoppinsRegular.ttf);
+  font-weight: 400;
+}
+
+@font-face {
+  font-family: Poppins;
+  src: url(../assets/fonts/PoppinsMedium.ttf);
+  font-weight: 500;
+}
+
+@font-face {
+  font-family: Poppins;
+  src: url(../assets/fonts/PoppinsSemiBold.ttf);
+  font-weight: 600;
+}
+
+@font-face {
+  font-family: Poppins;
+  src: url(../assets/fonts/PoppinsBold.ttf);
+  font-weight: 700;
+}
+
+@font-face {
+  font-family: Poppins;
+  src: url(../assets/fonts/PoppinsExtraBold.ttf);
+  font-weight: 800;
+}
+
+@font-face {
+  font-family: Poppins;
+  src: url(../assets/fonts/PoppinsBlack.ttf);
+  font-weight: 900;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+
+  text-decoration: none;
+}
+
+body {
+  background: #1f2122;
+  font-family: Poppins;
+}
+
+main {
+  margin-top: 110px;
+  background-color: #27292a;
+  padding: 60px;
+  border-radius: 23px;
+  max-width: 1300px;
+  margin: 0 auto;
+}
+
+.navbar {
+  max-width: 1300px;
+  margin: 0 auto;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 0;
+  min-height: 80px;
+  margin-bottom: 20px;
+}
+
+.nav__left {
+  display: flex;
+  align-items: center;
+}
+
+.nav__right {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.nav__left__container {
+  display: flex;
+  align-items: center;
+  gap: 150px;
+}
+
+.nav__left__input {
+  display: flex;
+  align-items: center;
+  font-family: Poppins;
+}
+
+.nav__left__img {
+  margin-top: 10px;
+}
+
+.nav__right__profile__img {
+  display: flex;
+  align-items: center;
+  background-color: #27292a;
+  padding-right: 10px;
+  padding-left: 20px;
+  border-radius: 23px;
+}
+
+.nav__right__profile__img:hover {
+  background-color: #e75e8d;
+  transition: 0.3s ease all;
+  .nav__link {
+    color: #fff;
+  }
+}
+
+.nav__link {
+  font-size: 14px;
+  color: #666;
+  padding: 13px 10px;
+  display: block;
+}
+
+.nav__link:hover {
+  color: #f99;
+}
+
+.nav__right__img {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  margin-left: 5px;
+}
+
+.nav__left__input {
+  background-color: #27292a;
+  border-radius: 23px;
+  border: none;
+  color: #666;
+  font-size: 14px;
+  margin-top: 10px;
+}
+
+.nav__left__icon {
+  font-size: 16px;
+  color: #666;
+  margin-top: 10px;
+  font-weight: 700;
+}
+
+.nav__left__icon__input {
+  background-color: #27292a;
+  height: 46px;
+  border-radius: 23px;
+  font-size: 14px;
+  padding: 0px 5px 10px 45px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.details__games {
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+}
+
+.details__games__img {
+  border-radius: 23px;
+  object-fit: cover;
+}
+
+.details__title {
+  font-size: 45px;
+  text-transform: uppercase;
+  text-align: center;
+  margin: 60px 0px;
+  font-weight: 700;
+  color: #fff;
+  line-height: 1.2;
+}
+
+.fortnite__details {
+  border-radius: 23px;
+  padding: 30px;
+  background-color: #1f2122;
+}
+
+.fortnite__details__left {
+  background-color: #27292a;
+  border-radius: 23px;
+  padding: 30px;
+  margin-bottom: 30px;
+}
+
+.fortnite__details__right {
+  background-color: #27292a;
+  border-radius: 23px;
+  padding: 30px;
+  margin-bottom: 30px;
+}
+
+.fortnite__details__card__left__right {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 350px;
+}
+
+.fortnite__details__card__right {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.fortnite__details__card__title {
+  font-size: 15px;
+  font-weight: 700;
+  color: #fff;
+}
+
+.fortnite__details__card__subtitle {
+  font-weight: 400;
+  color: #666;
+  margin-top: 7px;
+  font-size: 15px;
+}
+
+.fortnite__details__card__number {
+  color: #fff;
+  font-size: 14px;
+}
+
+.fortnite__details__card__star__icon {
+  color: yellow;
+}
+
+.fortnite__details__card__download__icon {
+  color: #ec6090;
+}
+
+.fortnite__details__right__icons {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 500px;
+  height: 55px;
+  gap: 80px;
+}
+
+.fortnite__details__right__infos {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 500px;
+  height: 143px;
+}
+
+.fortnite__details__left__right {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 30px;
+}
+
+.fortnite__details__icon__number {
+  text-align: center;
+}
+
+.fortnite__details__game__img {
+  border-radius: 23px;
+  margin-bottom: 30px;
+  width: 310px;
+  height: 230px;
+  width: 100%;
+}
+
+.fortnite__details__game__imgs {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+}
+
+.fortnite__details__subtitle {
+  font-size: 15px;
+  color: #666;
+  line-height: 30px;
+}
+
+.fortnite__details__button {
+  font-size: 14px;
+  color: #ec6090;
+  border: 1px solid #ec6090;
+  padding: 12px 30px;
+  display: inline-block;
+  border-radius: 25px;
+  font-weight: 400;
+  text-transform: capitalize;
+  letter-spacing: 0.5px;
+  transition: all 0.3s;
+  width: 100%;
+  text-align: center;
+  margin-top: 35px;
+}
+
+.fortnite__details__button:hover {
+  border-color: #fff;
+  background-color: #fff;
+  color: #e75e8d;
+}
+
+.related__games {
+  border-radius: 23px;
+  padding: 30px 30px 0px 30px;
+  background-color: #1f2122;
+  margin-top: 60px;
+}
+
+.related__games__title {
+  font-size: 34px;
+  margin-bottom: 30px;
+  color: #ec6090;
+  line-height: 1.2;
+  font-weight: 700;
+}
+
+.related__games__title__span {
+  color: #fff;
+  text-decoration: underline;
+}
+
+.related__games__card {
+  border-bottom: 1px solid #27292a;
+  padding-bottom: 20px;
+  margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+}
+
+.related__games__card__img {
+  max-width: 80px;
+  border-radius: 23px;
+  margin-right: 15px;
+}
+
+.related__games__card__left__right2 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 330px;
+}
+
+.related__games__card__left__right {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 350px;
+}
+
+.related__games__card__right {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.related__games__card__title {
+  font-size: 15px;
+  font-weight: 700;
+  color: #fff;
+}
+
+.related__games__card__subtitle {
+  font-weight: 400;
+  color: #666;
+  margin-top: 7px;
+  font-size: 15px;
+}
+
+.related__games__card__number {
+  color: #fff;
+  font-size: 14px;
+}
+
+.related__games__card__star__icon {
+  color: yellow;
+}
+
+.related__games__card__download__icon {
+  color: #ec6090;
+}
+
+.related__games__cards {
+  display: grid;
+  grid-template-columns: repeat(2, auto);
+  gap: 20px;
+  align-items: center;
+}
+
+.footer {
+  padding: 30px 0;
+}
+
+.footer__text {
+  text-align: center;
+  color: #fff;
+  font-weight: 300;
+  font-size: 15px;
+  line-height: 30px;
+}
