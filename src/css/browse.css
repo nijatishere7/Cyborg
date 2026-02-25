@@ -570,3 +570,91 @@ main {
   font-size: 15px;
   line-height: 30px;
 }
+
+@media (max-width: 1024px) {
+  main {
+    margin: 20px;
+    padding: 30px;
+  }
+
+  .nav__left__container {
+    gap: 50px;
+  }
+
+  .featured__top {
+    flex-direction: column;
+  }
+
+  .featured__games,
+  .top__downloaded {
+    width: 100%;
+  }
+
+  .featured__cards {
+    justify-content: space-around;
+    flex-wrap: wrap;
+  }
+
+  .stream__cards {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+}
+
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    gap: 20px;
+    padding: 20px 0;
+  }
+
+  .nav__left__container {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .nav__right {
+    gap: 10px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .featured__cards {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .featured__card__img {
+    width: 100%;
+    max-width: 300px;
+  }
+
+  .live__stream__cards {
+    flex-direction: column;
+  }
+
+  .top__download__game__infos__icon2 {
+    gap: 20px;
+  }
+
+  .featured__title,
+  .top__downloaded__title,
+  .live__stream__title {
+    font-size: 26px;
+  }
+}
+
+@media (max-width: 480px) {
+  .nav__left__icon__input {
+    padding: 0px 5px 0px 15px;
+  }
+
+  .top__downloaded__game {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .top__game__card__icon__number__container {
+    justify-content: center;
+  }
+}

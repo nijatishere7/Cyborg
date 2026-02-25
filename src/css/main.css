@@ -454,4 +454,94 @@ main {
   line-height: 30px;
 }
 
+@media only screen and (max-width: 1200px) {
+  .navbar,
+  main {
+    max-width: 95%;
+  }
 
+  .popular__cards {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media only screen and (max-width: 992px) {
+  .nav__left__container {
+    gap: 30px;
+  }
+
+  .hero__infos {
+    width: 100%;
+    text-align: center;
+  }
+
+  .popular__cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .library__games__infos {
+    flex-wrap: wrap;
+    justify-content: center;
+    text-align: center;
+    gap: 20px;
+  }
+
+  .library__game__container {
+    width: 40%;
+  }
+
+  .library__game__img {
+    margin-right: 0;
+  }
+}
+
+@media only screen and (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .nav__right {
+    gap: 10px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .hero {
+    padding: 40px 20px;
+  }
+
+  .hero__title {
+    font-size: 30px;
+  }
+
+  .popular__cards {
+    grid-template-columns: 1fr;
+  }
+
+  main {
+    padding: 30px 15px;
+  }
+}
+
+@media only screen and (max-width: 576px) {
+  .nav__left__input {
+    display: none;
+  }
+
+  .library__game__container {
+    width: 100%;
+  }
+
+  .popular__title,
+  .library__title {
+    font-size: 24px;
+    text-align: center;
+  }
+
+  .library__game__button,
+  .library__game__button2 {
+    width: 100%;
+    text-align: center;
+  }
+}

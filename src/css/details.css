@@ -424,3 +424,117 @@ main {
   font-size: 15px;
   line-height: 30px;
 }
+
+@media (max-width: 1200px) {
+  main {
+    margin: 20px;
+    padding: 40px;
+  }
+
+  .fortnite__details__left__right {
+    flex-direction: column;
+    gap: 0;
+  }
+
+  .fortnite__details__left,
+  .fortnite__details__right {
+    width: 100%;
+  }
+
+  .fortnite__details__card__left__right {
+    justify-content: space-between;
+    gap: 0;
+  }
+
+  .related__games__cards {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    gap: 20px;
+    padding: 20px 0;
+  }
+
+  .nav__left__container {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .nav__right {
+    gap: 10px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .details__games {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .details__games__img {
+    width: 100% !important;
+    height: auto !important;
+  }
+
+  .details__title {
+    font-size: 30px;
+    margin: 40px 0;
+  }
+
+  .fortnite__details__game__imgs {
+    flex-direction: column;
+  }
+
+  .fortnite__details__right__icons {
+    width: 100%;
+    gap: 20px;
+    flex-wrap: wrap;
+    height: auto;
+  }
+
+  .related__games__card {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .related__games__card__img {
+    margin-right: 0;
+    margin-bottom: 15px;
+    max-width: 120px;
+  }
+
+  .related__games__card__left__right,
+  .related__games__card__left__right2 {
+    gap: 50px;
+    justify-content: center;
+  }
+}
+
+@media (max-width: 480px) {
+  main {
+    padding: 20px;
+  }
+
+  .fortnite__details {
+    padding: 15px;
+  }
+
+  .fortnite__details__card__left__right {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .related__games__card__left__right,
+  .related__games__card__left__right2 {
+    gap: 20px;
+    flex-direction: row;
+  }
+
+  .fortnite__details__button {
+    padding: 12px 10px;
+    font-size: 13px;
+  }
+}

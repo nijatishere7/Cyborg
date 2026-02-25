@@ -447,3 +447,129 @@ main {
   font-size: 15px;
   line-height: 30px;
 }
+
+@media (max-width: 1200px) {
+  main,
+  .navbar {
+    max-width: 95%;
+    padding: 30px;
+  }
+  .nav__left__container {
+    gap: 30px;
+  }
+
+  .profile__top {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+  }
+
+  .profile__top__infos {
+    padding-right: 0;
+    text-align: center;
+    flex: 1 1 100%;
+    order: 2;
+  }
+
+  .profile__top__img {
+    padding-right: 0;
+    width: 300px;
+    order: 1;
+  }
+
+  .profile__top__stats {
+    width: 100%;
+    order: 3;
+  }
+
+  .popular__cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 992px) {
+  .library__games__infos {
+    flex-wrap: wrap;
+    justify-content: center;
+    text-align: center;
+    gap: 20px;
+  }
+
+  .library__game__container {
+    width: 40%;
+  }
+
+  .library__game__img {
+    margin-right: 0;
+  }
+
+  .library__game__button {
+    width: 100%;
+  }
+  .nav__right {
+    gap: 10px;
+  }
+
+  .nav__link {
+    font-size: 12px;
+    padding: 8px;
+  }
+}
+
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    gap: 20px;
+    padding: 20px 0;
+  }
+
+  .nav__left__container {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .nav__right {
+    gap: 10px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  .profile__top__img {
+    width: 100%;
+    height: auto;
+  }
+
+  .profile__top__info__subtitle {
+    br {
+      display: none;
+    }
+  }
+
+  .popular__cards {
+    grid-template-columns: 1fr;
+  }
+
+  .popular__title,
+  .library__title {
+    font-size: 26px;
+    text-align: center;
+  }
+
+  .library__game__container {
+    width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  main {
+    padding: 15px;
+  }
+
+  .profile__top__stats {
+    padding: 20px;
+  }
+
+  .profile__top__info__button2 {
+    width: 100%;
+    text-align: center;
+  }
+}
