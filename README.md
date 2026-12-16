@@ -1,31 +1,60 @@
-🎮 Cyborg Gaming - Responsive Web Portal
-Cyborg Gaming, oyunsevərlər üçün hazırlanmış, müasir dizayna malik çoxsəhifəli bir veb portal layihəsidir. Bu layihə istifadəçilərə oyunları kəşf etmək, canlı yayımları izləmək və öz profillərini idarə etmək imkanı verən interfeysi simulyasiya edir.
+# Cyborg Gaming Portal
 
-✨ Xüsusiyyətlər
-Tam Responsive Dizayn: Mobil, planşet və masaüstü cihazlar üçün tam uyğunlaşdırılmış interfeys.
+Multi-page responsive gaming portal built with HTML5 and CSS3.
 
-Çoxsəhifəli Struktur: Home, Browse, Details, Streams və Profile səhifələri.
+## Project Overview
 
-Müasir UI/UX: Qaranlıq rejim (Dark Mode) əsaslı, estetik və oyun dünyasına uyğun dizayn.
+**Cyborg Gaming Portal** is a five-page website for gamers: a home page with featured games, a browse page, game details, live streams and a player profile. It is a layout practice project based on a free HTML template.
 
-Dinamik Grid Sistemi: Oyun kartları və canlı yayımlar üçün çevik düzülüş.
+This project was built as HTML/CSS practice, including the multi-page structure, per-page stylesheets and responsive layouts.
 
-🛠 Texnologiyalar
-HTML5: Səhifə strukturu üçün.
+## Tech Stack
 
-CSS3: Stil, animasiyalar və Flexbox/Grid sistemləri üçün.
+### Frontend
+- HTML5
+- CSS3 (Flexbox, Grid, media queries)
+- Font Awesome icons
 
-FontAwesome: İkonlar üçün.
+### Hosting
+- Vercel
 
-Google Fonts: Poppins şrift ailəsi.
+## How It Works
 
-📂 Səhifə Strukturu
-Home (Ana Səhifə): Ən populyar oyunlar və layihə haqqında ümumi məlumat.
+1. Each page is a static HTML file with its own stylesheet in `src/css/`.
+2. Shared styles live in `src/css/main.css`.
+3. Pages link to each other through the top navigation.
 
-Browse (Kəşf et): Yeni oyunlar və trend olan kateqoriyalar.
+## Platform Features
 
-Details (Detallar): Seçilmiş oyun haqqında ətraflı məlumat və video önizləmə.
+### Pages
+- Featured and most popular games
+- Game library with download counts
+- Game details with similar games
+- Live streams list
+- Player profile with clips and game stats
 
-Streams (Yayımlar): Canlı yayımlanan oyunlar və ən çox izlənilən yayımçılar siyahısı.
+### Layout
+- Dark gaming theme
+- Responsive cards and grids
+- No JavaScript
 
-Profile (Profil): İstifadəçinin şəxsi məlumatları, klipləri və oyun kitabxanası.
+## Main Pages
+
+### Site
+- `index.html` — Home
+- `browse.html` — Browse games
+- `details.html` — Game details
+- `streams.html` — Live streams
+- `profile.html` — Player profile
+
+## Quick Start
+
+No build step.
+
+```powershell
+start index.html         # or serve the folder with any static server
+```
+
+## Author
+
+**Nijat Allahverdiyev** — Full Stack Developer
